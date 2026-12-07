@@ -1,0 +1,9 @@
+[project]
+name = "shop-api"
+version = "1.0.0"
+description = "A small shop API: items, search and orders."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
