@@ -19,7 +19,9 @@ def health():
 
 @app.get("/items")
 def list_items():
-    return {"items": list(store.ITEMS.values())}
+    items = list(store.ITEMS.values())
+    total_stock = sum(item["stock"] for item in store.ITEMS)
+    return {"items": items, "total_stock": total_stock}
 
 
 @app.get("/items/search")
